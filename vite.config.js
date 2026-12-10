@@ -26,6 +26,9 @@ function getHtmlInputs(dir = __dirname, entries = {}) {
 }
 
 export default defineConfig({
+	server: {
+		host: true,
+	},
 	build: {
 		rollupOptions: {
 			input: getHtmlInputs(),
