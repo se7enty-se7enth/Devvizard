@@ -185,7 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
 /* ==========================================================================
    4. КУРСОР САЙТА
    ========================================================================== */
-/* document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', () => {
 	const dot = document.getElementById('cursor-dot')
 	const ring = document.getElementById('cursor-ring')
 	if (!dot || !ring) return
@@ -212,7 +212,7 @@ document.addEventListener('DOMContentLoaded', () => {
 		requestAnimationFrame(render)
 	}
 	render()
-}) */
+})
 
 /* ==========================================================================
    5. HERO ЭФФЕКТЫ (X-RAY И 3D КАРТЫ)
